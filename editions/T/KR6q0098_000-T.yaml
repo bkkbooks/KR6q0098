@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0098/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 禪宗決疑集
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T48/T48n2021.xml
+    old_id: T48n2021
+hash: sha256:8dae52baca92da300d955a3db9d9f0a293bb174b73efab9b341414b3bb17e443
