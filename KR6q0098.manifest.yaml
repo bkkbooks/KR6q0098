@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0098_000.yaml, hash: 'sha256:8dae52baca92da300d955a3db9d9f0a293bb174b73efab9b341414b3bb17e443'}
-  - {seq: 1, filename: KR6q0098_001.yaml, hash: 'sha256:f263d185a6854cdb064df43b274881ea69bf4d31bda182616853f623b4988c73'}
+  - {seq: 1, filename: KR6q0098_001.yaml, hash: 'sha256:db22d0539a3256f16caaa4cdd04ad76ca9d0392452197772dd68ab605424151b'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0098_001.markers.yaml, hash: 'sha256:d7a897f473624bd8287c53c2641f9a9d69abe275b33968f6061dc6cb4c3cbaa1'}
+  - {seq: 0, role: markers, filename: assets/KR6q0098_000.markers.yaml, hash: 'sha256:bf5cacce883e59a322c52794053a389ee3d57189cb99322912139dfcaceb1b13'}
+  - {seq: 1, role: markers, filename: assets/KR6q0098_001.markers.yaml, hash: 'sha256:ed076890d8ecd07fbdea3d7a8e232f5b359394880b9efc06ff78c134c70162ee'}
 table_of_contents:
 - ref:
     seq: 1
@@ -246,7 +247,4 @@ table_of_contents:
   label: 復懲懈惰止境息迷
   type: mulu
   level: 1
-hash: sha256:a3ef48bf3814539790f1c6ef39432ea75a1b3f5fd161f4020e718694b20e610e
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:a6d6fa4fef8a776746d4cc7ae25ba23862b3bdc874836c6c582172b5c7b77226
