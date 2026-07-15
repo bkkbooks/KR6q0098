@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0098/v1
 canonical_location: https://kanripo.org/bkk/KR6q0098/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 禪宗決疑集
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0098_000.yaml, hash: 'sha256:8dae52baca92da300d955a3db9d9f0a293bb174b73efab9b341414b3bb17e443'}
-  - {seq: 1, filename: KR6q0098_001.yaml, hash: 'sha256:db22d0539a3256f16caaa4cdd04ad76ca9d0392452197772dd68ab605424151b'}
+  - {seq: 1, filename: KR6q0098_001.yaml, hash: 'sha256:5767579586b72e9c760681fb63deda81475c3e2207293306e94b1d5a9aeeea40'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0098_000.markers.yaml, hash: 'sha256:bf5cacce883e59a322c52794053a389ee3d57189cb99322912139dfcaceb1b13'}
-  - {seq: 1, role: markers, filename: assets/KR6q0098_001.markers.yaml, hash: 'sha256:ed076890d8ecd07fbdea3d7a8e232f5b359394880b9efc06ff78c134c70162ee'}
+  - {seq: 1, role: markers, filename: assets/KR6q0098_001.markers.yaml, hash: 'sha256:315e614b6884205ba59a700dd48360d381f0ca8825d9d8f929a9d91eff92d116'}
 table_of_contents:
 - ref:
     seq: 1
@@ -247,4 +247,7 @@ table_of_contents:
   label: 復懲懈惰止境息迷
   type: mulu
   level: 1
-hash: sha256:a6d6fa4fef8a776746d4cc7ae25ba23862b3bdc874836c6c582172b5c7b77226
+hash: sha256:7a5d20094f520d692317dd62fd7ef0da50c3290a77d3d2134536b35522f0e103
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
